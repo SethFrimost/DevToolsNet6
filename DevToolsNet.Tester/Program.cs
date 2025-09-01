@@ -21,7 +21,7 @@ using Microsoft.CodeAnalysis.Scripting;
 using System.Dynamic;
 
 
-TestGoogle.Drive();
+//TestGoogle.Drive();
 
 /*string file = "C:\\temp\\Penépolis_371337992\\Penépolis_371337992";
 var x = new System.Xml.Serialization.XmlSerializer(typeof(DynamicObject));
@@ -39,11 +39,11 @@ string str = System.Text.Json.JsonSerializer.Serialize(s);
 
 Console.WriteLine(str);
 
-
+*/
 Filtro filtro = new Filtro();
 filtro.AddScript("suma", "data.X + data.Y");
-*/
-/*
+
+
 dynamic datos = new System.Dynamic.ExpandoObject();
 datos.globals = new System.Dynamic.ExpandoObject();
 datos.X = 15;
@@ -53,7 +53,7 @@ var a = filtro.RunScript("suma", datos);
 Dictionary<string,object> dict = new Dictionary<string,object>();
 dict.Add("X", 15);
 dict.Add("Y", 5);
-*/
+
 /*var p = new Datos();
 p.X = 10;
 p.Y = 5;

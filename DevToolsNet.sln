@@ -75,6 +75,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DevToolsNet.GoogleServices"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DevToolsNet.Razor", "DevToolsNet.Razor\DevToolsNet.Razor.csproj", "{535C0783-8317-416B-9386-2F62A14D9367}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DevToolsNet.DBConectors", "DevToolsNet.DBConectors\DevToolsNet.DBConectors.csproj", "{86A8BEB3-157B-4659-92FB-1BA1D079BF3F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -201,6 +203,10 @@ Global
 		{535C0783-8317-416B-9386-2F62A14D9367}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{535C0783-8317-416B-9386-2F62A14D9367}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{535C0783-8317-416B-9386-2F62A14D9367}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86A8BEB3-157B-4659-92FB-1BA1D079BF3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86A8BEB3-157B-4659-92FB-1BA1D079BF3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86A8BEB3-157B-4659-92FB-1BA1D079BF3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86A8BEB3-157B-4659-92FB-1BA1D079BF3F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -225,6 +231,7 @@ Global
 		{39CCEBFB-3089-4A8F-BD08-16D25DD4CCC9} = {AEA59BC9-D75F-49A2-AEF1-CD8A3267D653}
 		{8DAC8A0C-124A-485F-829B-49FAE71149D8} = {AEA59BC9-D75F-49A2-AEF1-CD8A3267D653}
 		{78BA7A5A-D6E1-47E4-99F5-5F6FE62FECE5} = {AEA59BC9-D75F-49A2-AEF1-CD8A3267D653}
+		{86A8BEB3-157B-4659-92FB-1BA1D079BF3F} = {06AA81F5-6D38-44D6-9045-5F840F0322CB}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {851D85FB-37A4-47C9-AC7A-D8FB578036D9}
