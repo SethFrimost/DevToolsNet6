@@ -49,7 +49,7 @@
             tsbToFiles = new ToolStripButton();
             tstFileTemplate = new ToolStripTextBox();
             splitContainer1 = new SplitContainer();
-            treeTemplates = new WinFormsControlLibrary.TreeViewTools();
+            treeTemplates = new DevToolsNet.WinFormsControlLibrary.TreeViewTools();
             spcData = new SplitContainer();
             splitContainer2 = new SplitContainer();
             tvTags = new TreeView();
@@ -148,7 +148,7 @@
             // toolStripLabel2
             // 
             toolStripLabel2.Name = "toolStripLabel2";
-            toolStripLabel2.Size = new Size(34, 22);
+            toolStripLabel2.Size = new Size(35, 22);
             toolStripLabel2.Text = "Table";
             // 
             // tstTable
@@ -315,7 +315,7 @@
             txtManual.AcceptsReturn = true;
             txtManual.AcceptsTab = true;
             txtManual.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            txtManual.Font = new Font("Consolas", 8.25F, FontStyle.Regular, GraphicsUnit.Point);
+            txtManual.Font = new Font("Consolas", 8.25F);
             txtManual.Location = new Point(0, 15);
             txtManual.Multiline = true;
             txtManual.Name = "txtManual";

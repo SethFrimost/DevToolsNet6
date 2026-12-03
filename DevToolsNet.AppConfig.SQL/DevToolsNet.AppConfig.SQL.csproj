@@ -7,7 +7,7 @@
 	  <PackageProjectUrl>https://github.com/SethFrimost/DevToolsNet6/tree/main/DevToolsNet.AppConfig</PackageProjectUrl>
 	  <Description>Application config manager, allow load configs from external sources.</Description>
 	  <PackageOutputPath>..\outPackages</PackageOutputPath>
-    <Version>1.3.0</Version>
+    <Version>1.3.1</Version>
   </PropertyGroup>
 
 	<PropertyGroup Condition="'$(TargetFramework)' == 'net6.0'">
@@ -24,7 +24,7 @@
 	<ItemGroup>
   <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.8" />
   <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.8" />
-  <PackageReference Include="System.Data.SqlClient" Version="4.8.5" />
+  <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DevToolsNet.AppConfig\DevToolsNet.AppConfig.csproj" />

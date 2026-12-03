@@ -62,14 +62,14 @@
             // tsmiGenerador
             // 
             tsmiGenerador.Name = "tsmiGenerador";
-            tsmiGenerador.Size = new Size(136, 22);
+            tsmiGenerador.Size = new Size(180, 22);
             tsmiGenerador.Text = "Generador";
             tsmiGenerador.Click += tsmiGenerador_Click;
             // 
             // tsmiSqlRunner
             // 
             tsmiSqlRunner.Name = "tsmiSqlRunner";
-            tsmiSqlRunner.Size = new Size(136, 22);
+            tsmiSqlRunner.Size = new Size(180, 22);
             tsmiSqlRunner.Text = "SQL Runner";
             tsmiSqlRunner.Click += tsmiSqlRunner_Click;
             // 
@@ -105,7 +105,7 @@
             // 
             tCPToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { tcpServerToolStripMenuItem, tcpClientToolStripMenuItem });
             tCPToolStripMenuItem.Name = "tCPToolStripMenuItem";
-            tCPToolStripMenuItem.Size = new Size(39, 20);
+            tCPToolStripMenuItem.Size = new Size(40, 20);
             tCPToolStripMenuItem.Text = "TCP";
             // 
             // tcpServerToolStripMenuItem
@@ -126,6 +126,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ControlDarkDark;
             ClientSize = new Size(1013, 608);
             Controls.Add(menuStrip1);
             Icon = (Icon)resources.GetObject("$this.Icon");

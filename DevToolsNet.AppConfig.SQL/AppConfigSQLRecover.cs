@@ -106,7 +106,7 @@ namespace DevToolsNet.AppConfig.SQL
             List<AppConfig> res = new List<AppConfig>();
             if(configs == null && configs.Count() == 0) return res;
 
-            var confsApp = configs.FindAll(x=>x.App == app && x.From <= date && x.To >=date);
+            var confsApp = configs.FindAll(x=>string.Equals(x.App,app, StringComparison.OrdinalIgnoreCase) && x.From <= date && x.To >=date);
 
             return res;
         }
